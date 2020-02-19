@@ -9,6 +9,8 @@ Frontend:
 
 ## Technologies
 - HTML
+Resources: 
+- https://www.w3schools.com/html/default.asp
 - CSS
 - JavaScript
 - Bootstrap (CSS framework)
