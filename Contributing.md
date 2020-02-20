@@ -1,1 +1,0 @@
-there will be content here on contributing to the project
