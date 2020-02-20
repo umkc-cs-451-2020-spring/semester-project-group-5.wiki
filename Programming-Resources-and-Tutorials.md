@@ -65,7 +65,7 @@ source ~/.bash_profile
 
 Install ruby
 ```bash
-rbenv install 2.6.5
+rbenv install 2.7.0
 rbenv rehash
 ```
 
