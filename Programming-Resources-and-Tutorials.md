@@ -12,6 +12,7 @@ Essentially, react will handle serving up the webpage to the user. User data, no
 [This tutorial](https://medium.com/@pamit/todo-list-building-a-react-app-with-rails-api-7a3027907665) is actually pretty close to what we will be doing, so take a look at it as an example
 ## Installation Instructions
 #### Windows
+I will note, that it _is_ possible to install ruby and rails on windows. However, it is still recommended that you develop ruby on either Mac or Linux. Some ruby libraries may still have not been brought up-to-date for development on windows.
 - https://stackify.com/install-ruby-on-windows-everything-you-need-to-get-going/ Windows installation (good luck)
 
 ### Pre-requisites 
