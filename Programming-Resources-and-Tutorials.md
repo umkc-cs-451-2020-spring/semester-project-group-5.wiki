@@ -11,8 +11,9 @@ Essentially, react will handle serving up the webpage to the user. User data, no
 
 [This tutorial](https://medium.com/@pamit/todo-list-building-a-react-app-with-rails-api-7a3027907665) is actually pretty close to what we will be doing, so take a look at it as an example
 ## Installation Instructions
-I will note, that it _is_ possible to install ruby and rails on windows. However, it is still recommended that you develop ruby on either Mac or Linux. Some ruby libraries may still have not been brought up-to-date for development on windows.
-- https://stackify.com/install-ruby-on-windows-everything-you-need-to-get-going/ Windows installation (good luck)
+I will note, that it _is_ possible to install ruby and rails on windows. However, it is still recommended that you develop ruby on either Mac or Linux. Some ruby libraries may still have not been brought up-to-date for development on windows.  
+
+[Windows installation](https://stackify.com/install-ruby-on-windows-everything-you-need-to-get-going/) (good luck)
 
 ### Pre-requisites 
 Since rails needs to access a database, we need to install the mysql client onto our machines for it to hit
@@ -26,6 +27,11 @@ Start the Server
 ```bash
 sudo systemctl start mysql
 ```
+
+Have the server start on boot up
+```bash
+sudo systemctl enable mysql
+```
 #### Mac  
 If not already installed, download brew with this command
 ```bash
@@ -35,11 +41,6 @@ Install and start the service
 ```bash
 brew install mysql@5.7
 brew services start mysql@5.7
-```
-
-Restart server on boot up
-```bash
-sudo systemctl enable mysql
 ```
 
 ### Ruby
