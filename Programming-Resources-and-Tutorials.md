@@ -62,18 +62,6 @@ rbenv init
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile #use ~/.zshrc if you are using zsh for your shell instead of bash
 source ~/.bash_profile
 ```
-
-Install ruby
-```bash
-rbenv install 2.7.0
-rbenv rehash
-```
-
-### Rails
-```bash
-gem install bundler
-gem install rails
-```
 ## Resources
 #### API
 - [How to design APIs](https://www.youtube.com/watch?v=_YlYuNMTCc8&feature=youtu.be)
