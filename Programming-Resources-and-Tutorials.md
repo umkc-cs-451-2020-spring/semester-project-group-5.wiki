@@ -21,6 +21,7 @@ Since rails needs to access a database, we need to install the mysql client onto
 ```bash
 sudo apt-get update
 sudo apt-get install mysql-server
+sudo apt-get install libmysqlclient-dev
 ```
 
 Start the Server
